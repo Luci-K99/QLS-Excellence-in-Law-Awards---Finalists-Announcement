@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Microsoft//Outlook Web//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000B714249B5C07DD01000000000000000
+ 0100000007608FC18E8D7A44C97F6E369B2E1A613
+DTSTAMP:20260629T004251Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:2026 Queensland Law Society Excellence in Law Awards Finalists Anno
+ uncement
+DESCRIPTION:Join Queensland Law Society on Monday 13 July at 12:00pm AEST&n
+ bsp\;as we announce the finalists for the 2026 Excellence in Law Awards.Tu
+ ne in via the Queensland Law Society LinkedIn or Instagram channels as we 
+ recognise the outstanding individuals\, teams and organisations selected a
+ s finalists across this year's award categories.Why not gather your collea
+ gues and host a watch party? We'd love to see how you're celebrating\, so 
+ don't forget to tag @qldlawsociety.
+X-ALT-DESC;FMTTYPE=text/html:<div class="cal_4fc0"><div><div class="x_eleme
+ ntToProof" style="margin-top:1em\; margin-bottom:1em\; font-family:Aptos\,
+ Aptos_EmbeddedFont\,Aptos_MSFontService\,Calibri\,Helvetica\,sans-serif\; 
+ font-size:12pt\; color:rgb(0\,0\,0)">Join Queensland Law Society on <b>Mon
+ day 13 July at 12:00pm AEST</b>&nbsp\;as we announce the finalists for the
+  <b>2026 Excellence in Law Awards</b>.</div><div class="x_elementToProof" 
+ style="margin-top:1em\; margin-bottom:1em\; font-family:Aptos\,Aptos_Embed
+ dedFont\,Aptos_MSFontService\,Calibri\,Helvetica\,sans-serif\; font-size:1
+ 2pt\; color:rgb(0\,0\,0)">Tune in via the Queensland Law Society LinkedIn 
+ or Instagram channels as we recognise the outstanding individuals\, teams 
+ and organisations selected as finalists across this year's award categorie
+ s.</div><div class="x_elementToProof" style="margin-top:1em\; margin-botto
+ m:1em\; font-family:Aptos\,Aptos_EmbeddedFont\,Aptos_MSFontService\,Calibr
+ i\,Helvetica\,sans-serif\; font-size:12pt\; color:rgb(0\,0\,0)">Why not ga
+ ther your colleagues and host a watch party? We'd love to see how you're c
+ elebrating\, so don't forget to tag <b>@qldlawsociety</b>.</div><div style
+ ="font-family:Aptos\,Aptos_EmbeddedFont\,Aptos_MSFontService\,Calibri\,Hel
+ vetica\,sans-serif\; font-size:12pt\; color:rgb(0\,0\,0)"><br></div></div>
+ </div>
+ORGANIZER;CN=Lucinda Kittel:mailto:l.kittel@qls.com.au
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
